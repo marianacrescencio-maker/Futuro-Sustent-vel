@@ -1,0 +1,203 @@
+html
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <!-- Meta tags essenciais para o site funcionar bem -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Futuro Sustentável - Paraná</title>
+    
+    <!-- Conexão com o CSS (estilos) -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Fontes legais do Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- CABEÇALHO - Menu fixo no topo -->
+    <header class="cabecalho">
+        <nav class="menu">
+            <!-- Logo do site -->
+            <div class="logo">
+                <span>🌱 Futuro Sustentável</span>
+            </div>
+            
+            <!-- Menu com links para cada seção -->
+            <ul class="menu-lista">
+                <li><a href="#slide1" class="menu-link">Início</a></li>
+                <li><a href="#slide2" class="menu-link">Desafios</a></li>
+                <li><a href="#slide3" class="menu-link">Oportunidades</a></li>
+                <li><a href="#slide4" class="menu-link">Paraná</a></li>
+                <li><a href="#slide5" class="menu-link">Agricultura</a></li>
+                <li><a href="#slide6" class="menu-link">Indústria</a></li>
+                <li><a href="#slide7" class="menu-link">Energia</a></li>
+                <li><a href="#slide8" class="menu-link">Soluções</a></li>
+                <li><a href="#slide9" class="menu-link">Conclusão</a></li>
+            </ul>
+            
+            <!-- Menu hamburguer para celular (aparece só no mobile) -->
+            <div class="menu-hamburguer" onclick="abrirMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- CONTEÚDO PRINCIPAL - Cada slide vira uma seção -->
+    <main>
+        <!-- SLIDE 1: Introdução -->
+        <section id="slide1" class="slide">
+            <div class="container">
+                <h1 class="titulo-principal">Futuro Sustentável</h1>
+                <h2 class="subtitulo">O equilíbrio entre produção e meio ambiente no Paraná</h2>
+                <p class="descricao">Como o estado líder em produção agropecuária pode conciliar crescimento econômico com preservação ambiental.</p>
+                <a href="#slide2" class="botao">Explorar ➜</a>
+            </div>
+        </section>
+
+        <!-- SLIDE 2: Desafios -->
+        <section id="slide2" class="slide">
+            <div class="container">
+                <h2 class="titulo-secao">🌍 Desafios Atuais</h2>
+                <div class="cards-grid">
+                    <div class="card" onclick="mudarCorCard(this)">
+                        <h3>Mudanças Climáticas</h3>
+                        <p>Aumento da temperatura e eventos extremos afetando plantações.</p>
+                    </div>
+                    <div class="card" onclick="mudarCorCard(this)">
+                        <h3>Desmatamento</h3>
+                        <p>Pressão sobre a Mata Atlântica e outros biomas paranaenses.</p>
+                    </div>
+                    <div class="card" onclick="mudarCorCard(this)">
+                        <h3>Poluição de Rios</h3>
+                        <p>Agrotóxicos e resíduos industriais comprometendo recursos hídricos.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SLIDE 3: Oportunidades -->
+        <section id="slide3" class="slide">
+            <div class="container">
+                <h2 class="titulo-secao">💡 Oportunidades Sustentáveis</h2>
+                <div class="cards-grid">
+                    <div class="card" onclick="mudarCorCard(this)">
+                        <h3>Agroecologia</h3>
+                        <p>Produção orgânica e de baixo impacto ambiental.</p>
+                    </div>
+                    <div class="card" onclick="mudarCorCard(this)">
+                        <h3>Energia Solar</h3>
+                        <p>Paraná tem alto potencial para geração distribuída.</p>
+                    </div>
+                    <div class="card" onclick="mudarCorCard(this)">
+                        <h3>Turismo Ecológico</h3>
+                        <p>Valorização das belezas naturais do estado.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SLIDE 4: Paraná em Números -->
+        <section id="slide4" class="slide">
+            <div class="container">
+                <h2 class="titulo-secao">📊 Paraná em Números</h2>
+                <ul class="lista-dados">
+                    <li><strong>1º</strong> maior produtor de grãos do país</li>
+                    <li><strong>85%</strong> de cobertura florestal preservada</li>
+                    <li><strong>R$ 150 bi</strong> em produção agropecuária</li>
+                    <li><strong>+ de 300</strong> reservas ambientais</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- SLIDE 5: Agricultura Sustentável -->
+        <section id="slide5" class="slide">
+            <div class="container">
+                <h2 class="titulo-secao">🌽 Agricultura Sustentável</h2>
+                <div class="cards-grid">
+                    <div class="card" onclick="mudarCorCard(this)">
+                        <h3>Plantio Direto</h3>
+                        <p>Técnica que preserva o solo e evita erosão.</p>
+                    </div>
+                    <div class="card" onclick="mudarCorCard(this)">
+                        <h3>Rotação de Culturas</h3>
+                        <p>Mantém o solo fértil por mais tempo.</p>
+                    </div>
+                    <div class="card" onclick="mudarCorCard(this)">
+                        <h3>Biológicos</h3>
+                        <p>Controle de pragas sem agrotóxicos.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SLIDE 6: Indústria Verde -->
+        <section id="slide6" class="slide">
+            <div class="container">
+                <h2 class="titulo-secao">🏭 Indústria Verde</h2>
+                <ul class="lista-dados">
+                    <li>Certificação ISO 14001</li>
+                    <li>Logística reversa de embalagens</li>
+                    <li>Tratamento de efluentes</li>
+                    <li>Energia limpa nas fábricas</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- SLIDE 7: Matriz Energética -->
+        <section id="slide7" class="slide">
+            <div class="container">
+                <h2 class="titulo-secao">⚡ Matriz Energética</h2>
+                <div class="cards-grid">
+                    <div class="card" onclick="mudarCorCard(this)">
+                        <h3>Hidrelétrica</h3>
+                        <p>Itaipu: maior geradora de energia limpa</p>
+                    </div>
+                    <div class="card" onclick="mudarCorCard(this)">
+                        <h3>Biomassa</h3>
+                        <p>Aproveitamento de resíduos agrícolas</p>
+                    </div>
+                    <div class="card" onclick="mudarCorCard(this)">
+                        <h3>Solar</h3>
+                        <p>Crescimento de 300% nos últimos anos</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SLIDE 8: Soluções Práticas -->
+        <section id="slide8" class="slide">
+            <div class="container">
+                <h2 class="titulo-secao">🔧 Soluções para o Futuro</h2>
+                <ul class="lista-dados">
+                    <li>Recuperação de áreas degradadas</li>
+                    <li>Pagamento por serviços ambientais</li>
+                    <li>Educação ambiental nas escolas</li>
+                    <li>Incentivos fiscais para empresas verdes</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- SLIDE 9: Conclusão -->
+        <section id="slide9" class="slide">
+            <div class="container">
+                <h2 class="titulo-secao">🎯 Conclusão</h2>
+                <p class="texto-conclusao">O equilíbrio entre produção e meio ambiente é possível com inovação, políticas públicas e conscientização. O Paraná pode liderar esse movimento!</p>
+                <p class="frase-final">"Preservar hoje para colher amanhã" 🌿</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer class="rodape">
+        <p>Trabalho escolar - 2º ano Ensino Médio</p>
+        <p>Futuro Sustentável no Paraná</p>
+    </footer>
+
+    <!-- Conexão com o JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>

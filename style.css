@@ -1,0 +1,284 @@
+/* ===== RESET BÁSICO ===== */
+/* Tira todas as margens e paddings padrão do navegador */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===== VARIÁVEIS DE COR ===== */
+/* Facilita mudar as cores depois */
+:root {
+    --roxo-principal: #6B46C1;      /* Roxo mais escuro */
+    --roxo-claro: #9F7AEA;           /* Roxo mais claro */
+    --azul-principal: #3182CE;       /* Azul principal */
+    --azul-claro: #63B3ED;            /* Azul mais claro */
+    --branco: #FFFFFF;
+    --cinza-claro: #F7FAFC;
+    --cinza-escuro: #2D3748;
+}
+
+/* ===== ESTILOS GERAIS ===== */
+body {
+    font-family: 'Poppins', sans-serif;
+    color: var(--cinza-escuro);
+    line-height: 1.6;
+}
+
+/* ===== CABEÇALHO E MENU ===== */
+.cabecalho {
+    background: linear-gradient(135deg, var(--roxo-principal), var(--azul-principal));
+    /* Gradiente: combinação de roxo e azul */
+    padding: 1rem 0;
+    position: fixed;  /* Menu fixo no topo */
+    width: 100%;
+    top: 0;
+    z-index: 1000;    /* Fica acima de outros elementos */
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.menu {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Logo do site */
+.logo span {
+    color: var(--branco);
+    font-size: 1.5rem;
+    font-weight: 700;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+}
+
+/* Lista do menu */
+.menu-lista {
+    display: flex;
+    list-style: none;
+    gap: 1.5rem;
+}
+
+/* Links do menu */
+.menu-link {
+    color: var(--branco);
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 0.95rem;
+    transition: all 0.3s;  /* Transição suave */
+    padding: 0.5rem 0;
+    border-bottom: 2px solid transparent;
+}
+
+/* Efeito quando passa o mouse */
+.menu-link:hover {
+    border-bottom-color: var(--branco);
+    transform: translateY(-2px);
+}
+
+/* Menu hamburguer (escondido no desktop) */
+.menu-hamburguer {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+}
+
+.menu-hamburguer span {
+    width: 25px;
+    height: 3px;
+    background: var(--branco);
+    margin: 2px 0;
+    transition: 0.3s;
+}
+
+/* ===== SEÇÕES (SLIDES) ===== */
+.slide {
+    min-height: 100vh;  /* Cada slide ocupa a tela toda */
+    display: flex;
+    align-items: center;
+    padding: 80px 0;    /* Espaço para o menu fixo */
+    scroll-margin-top: 80px;  /* Ajuste para rolagem suave */
+}
+
+/* Cores alternadas para cada slide */
+.slide:nth-child(odd) {
+    background-color: var(--branco);
+}
+
+.slide:nth-child(even) {
+    background-color: var(--cinza-claro);
+}
+
+/* Container que centraliza o conteúdo */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+    width: 100%;
+}
+
+/* ===== TÍTULOS ===== */
+.titulo-principal {
+    font-size: 4rem;
+    font-weight: 700;
+    background: linear-gradient(135deg, var(--roxo-principal), var(--azul-principal));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 1rem;
+}
+
+.subtitulo {
+    font-size: 2rem;
+    color: var(--cinza-escuro);
+    margin-bottom: 1.5rem;
+}
+
+.titulo-secao {
+    font-size: 2.5rem;
+    margin-bottom: 3rem;
+    color: var(--roxo-principal);
+    border-left: 8px solid var(--azul-principal);
+    padding-left: 1.5rem;
+}
+
+/* ===== CARDS ===== */
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.card {
+    background: var(--branco);
+    padding: 2rem;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(107, 70, 193, 0.1);
+    transition: all 0.3s;
+    cursor: pointer;  /* Mostra que é clicável */
+    border: 2px solid transparent;
+}
+
+/* Efeito de hover nos cards */
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(49, 130, 206, 0.2);
+}
+
+/* Classe para quando o card é clicado (muda cor) */
+.card.clicado {
+    background: linear-gradient(135deg, var(--roxo-claro), var(--azul-claro));
+    color: var(--branco);
+    border-color: var(--roxo-principal);
+}
+
+.card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    color: var(--roxo-principal);
+}
+
+.card.clicado h3 {
+    color: var(--branco);
+}
+
+/* ===== LISTAS ===== */
+.lista-dados {
+    list-style: none;
+    font-size: 1.2rem;
+}
+
+.lista-dados li {
+    padding: 1rem;
+    margin: 0.5rem 0;
+    background: var(--branco);
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    border-left: 6px solid var(--azul-principal);
+}
+
+.lista-dados strong {
+    color: var(--roxo-principal);
+    font-size: 1.4rem;
+    margin-right: 1rem;
+}
+
+/* ===== BOTÕES ===== */
+.botao {
+    display: inline-block;
+    padding: 1rem 2rem;
+    background: linear-gradient(135deg, var(--roxo-principal), var(--azul-principal));
+    color: var(--branco);
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: 600;
+    margin-top: 2rem;
+    transition: transform 0.3s;
+    box-shadow: 0 4px 15px rgba(107, 70, 193, 0.3);
+}
+
+.botao:hover {
+    transform: scale(1.05);
+}
+
+/* ===== RODAPÉ ===== */
+.rodape {
+    background: var(--cinza-escuro);
+    color: var(--branco);
+    text-align: center;
+    padding: 2rem;
+}
+
+/* ===== RESPONSIVIDADE ===== */
+/* Tablets */
+@media (max-width: 992px) {
+    .titulo-principal {
+        font-size: 3rem;
+    }
+    
+    .subtitulo {
+        font-size: 1.5rem;
+    }
+}
+
+/* Celulares */
+@media (max-width: 768px) {
+    /* Ajusta títulos */
+    .titulo-principal {
+        font-size: 2.5rem;
+    }
+    
+    .titulo-secao {
+        font-size: 2rem;
+    }
+    
+    /* Mostra menu hamburguer */
+    .menu-hamburguer {
+        display: flex;
+    }
+    
+    /* Esconde menu normal */
+    .menu-lista {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: linear-gradient(135deg, var(--roxo-principal), var(--azul-principal));
+        flex-direction: column;
+        padding: 2rem;
+        text-align: center;
+    }
+    
+    /* Mostra menu quando ativo */
+    .menu-lista.ativo {
+        display: flex;
+    }
+    
+    /* Ajuste cards para 1 coluna */
+    .cards-grid {
+        grid-template-columns: 1fr;
+    }
+}
